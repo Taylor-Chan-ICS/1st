@@ -1,2 +1,6 @@
-# 1st
-我在GitHub上的第一个存储库
+#include<stdio.h>
+int main()
+{
+    printf("Hello World");
+    return 0;
+}
