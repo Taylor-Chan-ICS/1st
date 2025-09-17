@@ -2,6 +2,6 @@
 int main()
 {
     printf("Hello World");
-    int a = 10;
+    int a = 9;
     return 0;
 }
